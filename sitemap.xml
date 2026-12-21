@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://snahmd.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snahmd.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://snahmd.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://snahmd.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snahmd.com/"/>
+  </url>
+  <url>
+    <loc>https://snahmd.com/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snahmd.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://snahmd.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://snahmd.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snahmd.com/"/>
+  </url>
+  <url>
+    <loc>https://snahmd.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://snahmd.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://snahmd.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://snahmd.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://snahmd.com/"/>
+  </url>
+</urlset>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="t" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#FFB199"/><stop offset="0.45" stop-color="#FF5B37"/><stop offset="1" stop-color="#C2361A"/></radialGradient>
+    <radialGradient id="b" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#5A5E68"/><stop offset="0.5" stop-color="#24262C"/><stop offset="1" stop-color="#0E0F12"/></radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0D0E11"/>
+  <ellipse cx="32" cy="41" rx="21" ry="12" fill="url(#b)"/>
+  <ellipse cx="32" cy="37.5" rx="21" ry="12" fill="#2E3138"/>
+  <ellipse cx="32" cy="27" rx="21" ry="12" fill="#B82E14"/>
+  <ellipse cx="32" cy="23.5" rx="21" ry="12" fill="url(#t)"/>
+  <path d="M29.6 19.2 L34.4 17.2 L34.4 29" fill="none" stroke="#FFF4EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
